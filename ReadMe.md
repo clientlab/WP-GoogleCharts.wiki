@@ -6,7 +6,7 @@
 2. Введите табличные данные для построения графика. Пример https://docs.google.com/spreadsheets/d/1jUaEQi0Lr_n4yKg4tl31dfDXo2RhYBEf7Gj5d8fBrOQ/edit#gid=0 
 3. Включите доступ по ссылке для документа с правами чтения
 4. Скопируйте ID документа из адресной строки https://docs.google.com/spreadsheets/d/ **1jUaEQi0Lr_n4yKg4tl31dfDXo2RhYBEf7Gj5d8fBrOQ** /edit#gid=0
-5. Установите плагин в ваш WordPrss
+5. Установите плагин в ваш WordPress
 6. В окне редактора tinyMCE нажмите на кнопку GoogleChart
 7. Заполните поля формы и вставьте шорткод графика
 8. Обновите страницу
